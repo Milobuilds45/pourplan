@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Pour Plan - AI Drink Recipe Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'neon-bg': '#0B0B10',
+              'neon-panel': '#141726',
+              'neon-border': '#2E2B4A',
+              'neon-text': '#E6E6E9',
+              'neon-muted': '#A8ACB3',
+              'neon-cyan': '#00E5FF',
+              'neon-violet': '#6C3EFF',
+            },
+            boxShadow: {
+              'glow-cyan': '0 0 15px rgba(0, 229, 255, 0.35)',
+              'glow-cyan-lg': '0 0 25px rgba(0, 229, 255, 0.5)',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.16.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.542.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-neon-bg">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
